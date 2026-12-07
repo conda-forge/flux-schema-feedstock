@@ -1,5 +1,5 @@
 context:
-  version: "0.18.0"
+  version: "0.18.1"
   grep: ${{ "grep" if unix else "findstr" }}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/fluxcd/flux-schema/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 26936ea28543c1b08179100e7a3d6e4a27e7557a140a490b8a3db45c15dca9e8
+  sha256: 0f8b3b2b2dea332098b97845c226f22f92dae4569be6361e60fe76e8cfdb5a04
 
 build:
   number: 0
